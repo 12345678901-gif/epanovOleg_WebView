@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/btnMenu"
+        android:layout_width="115dp"
+        android:layout_height="49dp"
+        android:onClick="menuclick"
+        android:text="Меню"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btnAbout"
+        android:layout_width="116dp"
+        android:layout_height="47dp"
+        android:layout_marginTop="8dp"
+        android:onClick="onas"
+        android:text="О нас"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnMenu" />
+
+    <Button
+        android:id="@+id/btnContacts"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:onClick="contact"
+        android:text="Контакты"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnAbout" />
+
+    <View
+        android:id="@+id/divider"
+        android:layout_width="match_parent"
+        android:layout_height="4dp"
+        android:layout_marginTop="13dp"
+        android:background="?android:attr/listDivider"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnContacts" />
+
+    <ImageButton
+        android:id="@+id/btnVk"
+        style="@style/Base.Theme.MyApplication123333"
+        android:layout_width="38dp"
+        android:layout_height="32dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/vk"
+        android:onClick="vkclick"
+        android:tint="#03A9F4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/divider" />
+
+    <ImageButton
+        android:id="@+id/btnPhone"
+
+        android:layout_width="40dp"
+        android:layout_height="32dp"
+        android:layout_marginEnd="12dp"
+        android:background="@drawable/phone"
+        android:backgroundTint="#2196F3"
+        android:onClick="phoneclick"
+        app:layout_constraintBottom_toBottomOf="@+id/btnVk"
+        app:layout_constraintEnd_toStartOf="@+id/btnVk" />
+
+    <ImageButton
+        android:id="@+id/btnEmail"
+        android:layout_width="37dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="12dp"
+        android:background="@android:drawable/ic_menu_send"
+        android:backgroundTint="#03A9F4"
+        android:onClick="emailclick"
+        app:layout_constraintBottom_toBottomOf="@+id/btnVk"
+        app:layout_constraintStart_toEndOf="@+id/btnVk" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
